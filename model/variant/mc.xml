@@ -158,7 +158,7 @@
       <Options_ReportingThreshold type="float" unit="mg" scales="global">
         $(ReportingThreshold)
       </Options_ReportingThreshold>
-      <Options_DeleteAllInterimResults type="bool" scales="global">true</Options_DeleteAllInterimResults>
+      <Options_DeleteAllInterimResults type="bool" scales="global">false</Options_DeleteAllInterimResults>
       <Options_ShowExtendedErrorInformation type="bool" scales="global">true</Options_ShowExtendedErrorInformation>
       <Weather_Precipitation>
         <FromOutput component="Weather" output="PRECIPITATION"/>
@@ -378,8 +378,5 @@
       <SoilBulkDensity type="float" scales="global" unit="g/cm³">1.5</SoilBulkDensity>
       <Depth type="float" scales="global">5</Depth>
     </DepositionToPecSoil>
-    <DeleteFolder module="components" class="DeleteFolder">
-      <Path scales="global">$(_MCS_BASE_DIR_)\$(_MC_NAME_)\processing</Path>
-    </DeleteFolder>
   </Composition>
 </MCRun>
